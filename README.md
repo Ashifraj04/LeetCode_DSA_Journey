@@ -23,4 +23,5 @@ Appear Twice](https://leetcode.com/problems/find-the-xor-of-numbers-which-appear
 
 [2279 - Maximum bags with full capacity of Rocks](https://leetcode.com/problems/maximum-bags-with-full-capacity-of-rocks/submissions/2192968255/)
 
+[20 - Valid Parentheses](https://leetcode.com/problems/valid-parentheses/submissions/2225868039/)
 

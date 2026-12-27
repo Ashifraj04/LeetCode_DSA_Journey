@@ -1,35 +1,52 @@
+
+#include <stdbool.h>
+#include <string.h>
+
 bool isValid(char* s) {
-    char stack[100];
+
+    char stack[10000];
     int top = -1;
 
-    for(int i = 0; s[i] != '\0'; i++){
+    for (int i = 0; s[i] != '\0'; i++) {
 
-        if(s[i] == '(' || s[i] == '{' || s[i] == '['){
-            if(top == 99){
-                return false;
-            }
-            stack[++top] = s[i];
+        
+        if (s[i] == '(' || s[i] == '{' || s[i] == '[') {
+
+            top++;
+            stack[top] = s[i];
+
         }
-        else{
-            if(top == -1){
+
+    
+        else {
+
+            // Stack is empty
+            if (top == -1) {
                 return false;
             }
 
-            if(s[i] == ')' && stack[top] != '('){
+            // Check matching brackets
+            if (s[i] == ')' && stack[top] != '(') {
                 return false;
             }
 
-            if(s[i] == '}' && stack[top] != '{'){
+            if (s[i] == '}' && stack[top] != '{') {
                 return false;
             }
 
-            if(s[i] == ']' && stack[top] != '['){
+            if (s[i] == ']' && stack[top] != '[') {
                 return false;
             }
 
+           
             top--;
         }
     }
 
-    return true;
+  
+    if (top == -1) {
+        return true;
+    }
+
+    return false;
 }

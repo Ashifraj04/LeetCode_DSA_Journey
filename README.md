@@ -27,5 +27,8 @@ Appear Twice](https://leetcode.com/problems/find-the-xor-of-numbers-which-appear
 
 [645 - Set Mismatch](https://leetcode.com/problems/set-mismatch/submissions/2226367454/)
 
+[167 - Two Sum II - input array is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/submissions/2227143003/)
+
+
 
 
